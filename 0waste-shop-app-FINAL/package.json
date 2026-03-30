@@ -1,0 +1,40 @@
+{
+  "name": "0-waste-shop-food",
+  "version": "1.0.0",
+  "description": "0 Waste Shop Food — Trusted Circular Marketplace",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview",
+    "cap:sync": "vite build && npx cap sync",
+    "cap:android": "vite build && npx cap sync android && npx cap open android",
+    "cap:ios": "vite build && npx cap sync ios && npx cap open ios"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://t:eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJvcmNoaWRzIiwic3ViIjoiQHBpZXJyZS9zdG9yYWdlIiwicmVwbyI6ImMyMDBmZTA5LTEzNzUtNDllNC1iZDRmLTcxNWNkY2Q2YzQ5MiIsInNjb3BlcyI6WyJnaXQ6cmVhZCIsImdpdDp3cml0ZSJdLCJpYXQiOjE3NzQ1Nzc5NzIsImV4cCI6MTgwNTY4MTk3Mn0.VDLPzr3t_DoKaum0u7NKf2qmf3MlqmAtCEd7zAVMmO9-ZQ5aj1XdOd9ox6liFW8HNkkGhlfARFkhOCFIOhYKmA@orchids.code.storage/c200fe09-1375-49e4-bd4f-715cdcd6c492.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@capacitor/android": "^8.3.0",
+    "@capacitor/cli": "^8.3.0",
+    "@capacitor/core": "^8.3.0",
+    "@capacitor/ios": "^8.3.0",
+    "@supabase/supabase-js": "^2.100.1",
+    "i18next": "^25.10.10",
+    "lucide-react": "^1.7.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-i18next": "^16.6.6",
+    "react-router-dom": "^7.13.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.2.2",
+    "@vitejs/plugin-react": "^6.0.1",
+    "tailwindcss": "^4.2.2",
+    "vite": "^8.0.3"
+  }
+}

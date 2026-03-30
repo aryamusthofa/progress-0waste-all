@@ -1,0 +1,9 @@
+Ideku: Kan ada buat 2 buku" per tema dan ditotal ada 18, nah...
+Pake Generator Otomatis, nanti suruh request judul, Dah Diinput nanti minta ada info tambahan atau Custom detail Konsep? kalau Tidak maka langsung ia otomatis generate,
+dari bab sub bab dll sebanyak bisa 10 Bab bahkan lebih, Sub Bab bisa 5 Bahkan Lebih, tergantung user mau custom instruksi nya atau ga gitu,
+Default 12 Bab dengan masing" Sub Bab ada 3-7 gitu, Minimal bisa Generate Sebanyak 60 Halaman, Bahkan lebih ya pasti lebih baik, konsep pake apikey terus respon ambil dari apikey tersebut,
+dari prompt berupa input judul, terus input cunstom instruksi yes/no, kalau yes maka ada list berapa bab berapa sub bab nanti ai akan memberi estimasi jumlah halamannya,
+setelah itu maka akan ada suruh input gayanya bagaiamana, alur isinya mau kek gimana, info lainnya apa gitu bisa diinput user secara cutom penjelasan lainnya juga, dan ada juga opsi langsung jelaskan tanpa harus sebut berapa halaman gitu,
+contoh, custom instruction? yes. maka, akan ada 2 pilihan, intruct list by ai, atau your instruct, yang dimana misal ke your instruct maka bisa langsung custom instruksi langsung tanpa harus enyebutkan berapa halamannya,
+alias langsung input yang bisa kamu jelaskan biar bisa custom langsung dengan cepat, nah kalo list by ai misalnya, maka ya kek tadi suruh berapa Bab Sub Bab Style dll Agak Banyak lagi, nah kalo your instruct habis diinput custom nya maka akan langsung generate sampe jadi, minimal 60 lembar bahkan jauh lebih dari itu,
+ya bisa pake python nya langsung atau pake javascript aja, dan nanti bisa langsung diakses di terminal maupun lewat aplikasi .apk .exe dll bahkan bisa akses di web sekalipun, asal apikey ga kesebar, dan bersifat fleksibel juga, intinya ya itu web generator, kalo kena limit ai ya bakal ada peringatan limit juga.
